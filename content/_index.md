@@ -24,11 +24,19 @@ params:
   </div>
 {{< /hextra/hero-container >}}
 
-{{< hextra/feature-grid >}}
-  {{< hextra/feature-card
-    icon="clock"
-    title="No realtime clock"
-    subtitle="In this setup, the Pis do not have a battery-backed RTC, so the time may be incorrect after a cold boot until network time sync completes. With running certain services, this can cause immediate shutdown after boot. Read more..."
-    style="border-radius:0;"
-    link="/docs/no-realtime-clock" >}}
-{{< /hextra/feature-grid >}}
+<div class="hx:mt-6">
+  {{< hextra/feature-grid >}}
+    {{< hextra/feature-card
+      icon="fast-forward"
+      title="Raspberry Pi Boot Troubleshooting"
+      subtitle="Choosing SATA SSDs needed some tweaking of configuration parameters and analysis of previous boot logs. Read more..."
+      style="border-radius:0;"
+      link="/docs/raspberry-pi-boot-troubleshooting" >}}
+    {{< hextra/feature-card
+      icon="clock"
+      title="No realtime clock"
+      subtitle="In this setup, the Pis do not have a battery-backed RTC, so the time may be incorrect after a cold boot until network time sync completes. With running certain services, this can cause immediate shutdown after boot. Read more..."
+      style="border-radius:0;"
+      link="/docs/no-realtime-clock" >}}
+  {{< /hextra/feature-grid >}}
+</div>
