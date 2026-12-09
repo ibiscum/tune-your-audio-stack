@@ -5,6 +5,11 @@ title: Tune Your Audio Stack
 module:
   imports:
     - path: github.com/imfing/hextra
+    - path: github.com/ibiscum/snapcast
+      version: v0.35.1-0.20261206133927-4581a7cefba6
+      mounts:
+        - source: docs
+          target: content/external/snapcast
 
 markup:
   # allow raw html

@@ -1,7 +1,7 @@
 ---
-title: Leaf Page
+title: rmpd
 type: docs
-prev: docs/folder/
+prev: docs/applications/
 ---
 
 This page is under a folder.

@@ -1,8 +1,9 @@
 ---
 title: No Realtime Clock
 type: docs
+weight: 20
 prev: /
-next: docs/folder/
+next: docs/snapcast-fork
 ---
 
 In this setup, the Pis do not have a battery-backed RTC, so the time may be incorrect after a cold boot until network time sync completes. With running certain services, this can cause immediate shutdown after boot.

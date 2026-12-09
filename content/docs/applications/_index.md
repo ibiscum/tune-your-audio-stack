@@ -1,8 +1,8 @@
 ---
-title: Folder
+title: Rust Applications
 type: docs
-prev: docs/first-page
-next: docs/folder/leaf
+prev: /
+next: docs/applications/rmpd
 sidebar:
   open: true
 ---
