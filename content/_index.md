@@ -31,30 +31,30 @@ params:
       title="Raspberry Pi Boot Troubleshooting"
       subtitle="Choosing SATA SSDs needed some tweaking of configuration parameters and analysis of previous boot logs. Read more..."
       style="border-radius:0;"
-      link="tune-your-audio-stack/docs/raspberry-pi-boot-troubleshooting" >}}
+      link="docs/raspberry-pi-boot-troubleshooting" >}}
     {{< hextra/feature-card
       icon="clock"
       title="No realtime clock"
       subtitle="In this setup, the Pis do not have a battery-backed RTC, so the time may be incorrect after a cold boot until network time sync completes. With running certain services, this can cause immediate shutdown after boot. Read more..."
       style="border-radius:0;"
-      link="tune-your-audio-stack/docs/no-realtime-clock" >}}
+      link="docs/no-realtime-clock" >}}
     {{< hextra/feature-card
       icon="play"
       title="Customized Snapcast"
       subtitle="To avoid disturbing the upstream Snapcast repository, I forked it and added mostly regression tests with help from GitHub Copilot to better understand what is happening without changing the behaviour. Read more..."
       style="border-radius:0;"
-      link="/docs/snapcast-fork" >}}
+      link="docs/snapcast-fork" >}}
     {{< hextra/feature-card
       icon="play"
       title="Shairport-Sync Notes"
       subtitle="A focused set of changes and regression checks around my Shairport-Sync fork, documented to explain behaviour. Read more..."
       style="border-radius:0;"
-      link="/docs/shairport-sync" >}}
+      link="docs/shairport-sync" >}}
     {{< hextra/feature-card
       icon="code"
       title="Migrate to Rust"
       subtitle="My long-term goal is to move at least all user-space audio stack components to Rust, mainly for low-latency performance and memory safety. Read more..."
       style="border-radius:0;"
-      link="/docs/applications" >}}
+      link="docs/applications" >}}
   {{< /hextra/feature-grid >}}
 </div>
