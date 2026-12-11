@@ -45,6 +45,12 @@ params:
       style="border-radius:0;"
       link="/docs/snapcast-fork" >}}
     {{< hextra/feature-card
+      icon="play"
+      title="Shairport-Sync Notes"
+      subtitle="A focused set of changes and regression checks around my Shairport-Sync fork, documented to explain behaviour. Read more..."
+      style="border-radius:0;"
+      link="/docs/shairport-sync" >}}
+    {{< hextra/feature-card
       icon="code"
       title="Migrate to Rust"
       subtitle="My long-term goal is to move at least all user-space audio stack components to Rust, mainly for low-latency performance and memory safety. Read more..."

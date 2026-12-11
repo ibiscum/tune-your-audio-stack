@@ -10,6 +10,11 @@ module:
       mounts:
         - source: docs
           target: content/external/snapcast
+    - path: github.com/ibiscum/shairport-sync
+      version: v0.0.0-20261211204549-2632a2069d1b
+      mounts:
+        - source: docs
+          target: content/external/shairport-sync
 
 markup:
   # allow raw html
