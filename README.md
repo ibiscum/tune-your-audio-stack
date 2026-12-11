@@ -17,6 +17,8 @@ Note: in the settings, make sure to set the Pages deployment source to **GitHub 
 
 [Run the workflow manually](https://docs.github.com/en/actions/using-workflows/manually-running-a-workflow) if it's not triggered automatically.
 
+Homepage feature-card links use a leading `/` so the local Hextra shortcode override resolves them against Hugo's configured base URL, including its subdirectory.
+
 ## Local Development
 
 Pre-requisites: [Hugo](https://gohugo.io/getting-started/installing/), [Go](https://golang.org/doc/install) and [Git](https://git-scm.com)
