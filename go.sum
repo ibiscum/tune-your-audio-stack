@@ -2,5 +2,5 @@ github.com/ibiscum/shairport-sync v0.0.0-20261211204549-2632a2069d1b h1:wjanXvET
 github.com/ibiscum/shairport-sync v0.0.0-20261211204549-2632a2069d1b/go.mod h1:z4RlM+30ultjPsabrGnXsNThiIhIlm4POZPGjBpKg3k=
 github.com/ibiscum/snapcast v0.35.1-0.20261206133927-4581a7cefba6 h1:h3rpWPbE7edy18cLAthSTphZdO/RbG7RkJP7chnibIA=
 github.com/ibiscum/snapcast v0.35.1-0.20261206133927-4581a7cefba6/go.mod h1:sfxMq240C8l2t184MhEltGL8Yu89L3AiJVzBD2WnxPM=
-github.com/imfing/hextra v0.12.3 h1:DZHY2rUWYteyzjlHi9r4n7Bb5e2Q+6LXe4C1Dqn0ZjM=
-github.com/imfing/hextra v0.12.3/go.mod h1:vi+yhpq8YPp/aghvJlNKVnJKcPJ/VyAEcfC1BSV9ARo=
+github.com/imfing/hextra v0.13.0 h1:1zhCYy0tA9ZRErFBlU6NJEgR1HjK69bgd52EmpwnG00=
+github.com/imfing/hextra v0.13.0/go.mod h1:vi+yhpq8YPp/aghvJlNKVnJKcPJ/VyAEcfC1BSV9ARo=
