@@ -20,7 +20,7 @@ params:
     {{< /hextra/hero-subtitle >}}
   </div>
   <div class="hx:mb-6">
-    {{< hextra/hero-button text="Get Started" link="docs/introduction" style="border-radius:0">}}
+    {{< hextra/hero-button text="Get Started" link="/docs/introduction" style="border-radius:0">}}
   </div>
 {{< /hextra/hero-container >}}
 
@@ -38,6 +38,12 @@ params:
       subtitle="In this setup, the Pis do not have a battery-backed RTC, so the time may be incorrect after a cold boot until network time sync completes. With running certain services, this can cause immediate shutdown after boot. Read more..."
       style="border-radius:0;"
       link="/docs/no-realtime-clock" >}}
+    {{< hextra/feature-card
+      icon="fast-forward"
+      title="Audiotools-Rs"
+      subtitle="Audiotools-Rs provides command-line utilities for maintaining a local music library, submitting playback data to Last.fm, and coordinating playback across MPD, Shairport Sync/AirPlay, and Snapcast. Read more..."
+      style="border-radius:0;"
+      link="/docs/audiotools-rs" >}}
     {{< hextra/feature-card
       icon="play"
       title="Customized Snapcast"

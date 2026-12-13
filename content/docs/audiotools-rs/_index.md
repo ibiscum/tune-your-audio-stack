@@ -1,0 +1,12 @@
+---
+title: Audiotools-Rs
+type: docs
+prev: /
+next: docs/audiotools-rs
+sidebar:
+  open: true
+---
+
+You can find my repository here: [Audiotools-Rs](https://github.com/ibiscum/audiotools-rs)
+
+I created documents that explain the workspace applications in detail.
