@@ -11,10 +11,15 @@ module:
         - source: docs
           target: content/external/snapcast
     - path: github.com/ibiscum/shairport-sync
-      version: v0.0.0-20261211204549-2632a2069d1b
+      version: v0.0.0-20261212053419-59a9378f9cfa
       mounts:
         - source: docs
           target: content/external/shairport-sync
+    - path: github.com/ibiscum/audiotools-rs
+      version: v0.0.0-20261214053859-069563cd9bea
+      mounts:
+        - source: docs
+          target: content/external/audiotools-rs
 
 markup:
   # allow raw html

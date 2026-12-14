@@ -2,7 +2,7 @@
 title: Audiotools-Rs
 type: docs
 prev: /
-next: docs/audiotools-rs
+next: docs/audiotools-rs/maintain-album-art
 sidebar:
   open: true
 ---

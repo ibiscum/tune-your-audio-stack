@@ -39,7 +39,7 @@ params:
       style="border-radius:0;"
       link="/docs/no-realtime-clock" >}}
     {{< hextra/feature-card
-      icon="fast-forward"
+      icon="beaker"
       title="Audiotools-Rs"
       subtitle="Audiotools-Rs provides command-line utilities for maintaining a local music library, submitting playback data to Last.fm, and coordinating playback across MPD, Shairport Sync/AirPlay, and Snapcast. Read more..."
       style="border-radius:0;"
