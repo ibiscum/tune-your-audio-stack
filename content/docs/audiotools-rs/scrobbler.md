@@ -1,7 +1,7 @@
 ---
 type: docs
 prev: /
-next: docs/audiotools-rs/scrobbler
+next: docs/audiotools-rs/stream-arbiter
 ---
 
 {{% include "external/audiotools-rs/scrobbler" %}}

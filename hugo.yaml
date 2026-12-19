@@ -11,15 +11,25 @@ module:
         - source: docs
           target: content/external/snapcast
     - path: github.com/ibiscum/shairport-sync
-      version: v0.0.0-20261212053419-59a9378f9cfa
+      version: v0.0.0-20261218074601-a29a6a8a2b8b
       mounts:
         - source: docs
           target: content/external/shairport-sync
     - path: github.com/ibiscum/audiotools-rs
-      version: v0.0.0-20261214053859-069563cd9bea
+      version: v0.0.0-20261214190313-a9c17ec958fe
       mounts:
         - source: docs
           target: content/external/audiotools-rs
+    - path: github.com/ibiscum/shairplay-rust
+      version: v0.10.1-ibiscum.2.0.20261215231138-7b3ead90472c
+      mounts:
+        - source: docs
+          target: content/external/shairplay-rust
+    - path: github.com/ibiscum/cyanrip-rs
+      version: v0.5.1
+      mounts:
+        - source: docs
+          target: content/external/cyanrip-rs
 
 markup:
   # allow raw html

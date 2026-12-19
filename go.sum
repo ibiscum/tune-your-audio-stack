@@ -1,7 +1,11 @@
-github.com/ibiscum/audiotools-rs v0.0.0-20261214053859-069563cd9bea h1:IJ63MuxSMZeyYfOdXHK64hOMnmZhZH3kyhc2/pTk6e0=
-github.com/ibiscum/audiotools-rs v0.0.0-20261214053859-069563cd9bea/go.mod h1:qfEyZGIY9Sel2XFC4qLwbVJSAfaqq1LBi9hByfvVXYg=
-github.com/ibiscum/shairport-sync v0.0.0-20261212053419-59a9378f9cfa h1:+eYxzAHim06thHjBrEq7HMhx98OObqGCV1ORteFKUwI=
-github.com/ibiscum/shairport-sync v0.0.0-20261212053419-59a9378f9cfa/go.mod h1:z4RlM+30ultjPsabrGnXsNThiIhIlm4POZPGjBpKg3k=
+github.com/ibiscum/audiotools-rs v0.0.0-20261214190313-a9c17ec958fe h1:YN+aBY5aPXursn7iygTbiskjfi5R14NdjHt7WDn65OA=
+github.com/ibiscum/audiotools-rs v0.0.0-20261214190313-a9c17ec958fe/go.mod h1:qfEyZGIY9Sel2XFC4qLwbVJSAfaqq1LBi9hByfvVXYg=
+github.com/ibiscum/cyanrip-rs v0.5.1 h1:UFfZPyg5AtqlEcPVP65FzPAeyBPCsolzbvns+FzTcIM=
+github.com/ibiscum/cyanrip-rs v0.5.1/go.mod h1:z++tBmCRxLewAKz3GvbZOJFh+TG9nm1qLKSA3YNybos=
+github.com/ibiscum/shairplay-rust v0.10.1-ibiscum.2.0.20261215231138-7b3ead90472c h1:exWOZx4uF16+vTjHiE6jOy4ddt46j7PB3yggljXYFOY=
+github.com/ibiscum/shairplay-rust v0.10.1-ibiscum.2.0.20261215231138-7b3ead90472c/go.mod h1:3546qgTOCU91wFFJBeoeZ9NmJ2vVc0bnyi7cee/0cKU=
+github.com/ibiscum/shairport-sync v0.0.0-20261218074601-a29a6a8a2b8b h1:BqKJMprdFeZpd7zYOLBITYW09fQ6IVpo0uMKXyVX96s=
+github.com/ibiscum/shairport-sync v0.0.0-20261218074601-a29a6a8a2b8b/go.mod h1:z4RlM+30ultjPsabrGnXsNThiIhIlm4POZPGjBpKg3k=
 github.com/ibiscum/snapcast v0.35.1-0.20261206133927-4581a7cefba6 h1:h3rpWPbE7edy18cLAthSTphZdO/RbG7RkJP7chnibIA=
 github.com/ibiscum/snapcast v0.35.1-0.20261206133927-4581a7cefba6/go.mod h1:sfxMq240C8l2t184MhEltGL8Yu89L3AiJVzBD2WnxPM=
 github.com/imfing/hextra v0.13.0 h1:1zhCYy0tA9ZRErFBlU6NJEgR1HjK69bgd52EmpwnG00=
