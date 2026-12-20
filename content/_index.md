@@ -20,7 +20,7 @@ params:
     {{< /hextra/hero-subtitle >}}
   </div>
   <div class="hx:mb-6">
-    {{< hextra/hero-button text="Get Started" link="/docs/introduction" style="border-radius:0">}}
+    {{< hextra/hero-button text="Get Started" link="docs/introduction" style="border-radius:0">}}
   </div>
 {{< /hextra/hero-container >}}
 
@@ -31,7 +31,7 @@ params:
       title="Raspberry Pi Boot Troubleshooting"
       subtitle="Choosing SATA SSDs needed some tweaking of configuration parameters and analysis of previous boot logs. Read more..."
       style="border-radius:0;"
-      link="/docs/raspberry-pi-boot-troubleshooting" >}}
+      link="docs/raspberry-pi-boot-troubleshooting" >}}
     {{< hextra/feature-card
       icon="clock"
       title="No realtime clock"
