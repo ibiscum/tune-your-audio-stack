@@ -20,7 +20,7 @@ params:
     {{< /hextra/hero-subtitle >}}
   </div>
   <div class="hx:mb-6">
-    {{< hextra/hero-button text="Get Started" link="/docs/introduction" style="border-radius:0">}}
+    {{< hextra/hero-button text="Get Started" link="docs/introduction/" style="border-radius:0">}}
   </div>
 {{< /hextra/hero-container >}}
 
