@@ -1,11 +1,12 @@
 ---
 title: Cyanrip-Rs
 type: docs
-prev: /
-next: docs/cyanrip-rs/
+prev: /docs/applications/rmpc/
+weight: 10
+next: /docs/applications/shairport-sync-rs/
+---
 sidebar:
   open: true
----
 
 **cyanrip-rs** is a Rust port of the cyanrip CD ripping program.
 

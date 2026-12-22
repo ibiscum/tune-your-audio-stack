@@ -31,25 +31,25 @@ params:
       title="Raspberry Pi Boot Troubleshooting"
       subtitle="Choosing SATA SSDs needed some tweaking of configuration parameters and analysis of previous boot logs. Read more..."
       style="border-radius:0;"
-      link="docs/raspberry-pi-boot-troubleshooting/" >}}
+      link="docs/os/raspberry-pi-boot-troubleshooting/" >}}
     {{< hextra/feature-card
       icon="clock"
       title="No realtime clock"
       subtitle="In this setup, the Pis do not have a battery-backed RTC, so the time may be incorrect after a cold boot until network time sync completes. With running certain services, this can cause immediate shutdown after boot. Read more..."
       style="border-radius:0;"
-      link="docs/no-realtime-clock/" >}}
+      link="docs/os/no-realtime-clock/" >}}
     {{< hextra/feature-card
       icon="beaker"
       title="Audiotools-Rs"
       subtitle="Audiotools-Rs provides command-line utilities for maintaining a local music library, submitting playback data to Last.fm, and coordinating playback across MPD, Shairport Sync/AirPlay, and Snapcast. Read more..."
       style="border-radius:0;"
-      link="docs/audiotools-rs/" >}}
+      link="docs/applications/audiotools-rs/" >}}
     {{< hextra/feature-card
       icon="play"
       title="Customized Snapcast"
       subtitle="To avoid disturbing the upstream Snapcast repository, I forked it and added mostly regression tests with help from GitHub Copilot to better understand what is happening without changing the behaviour. Read more..."
       style="border-radius:0;"
-      link="docs/snapcast-fork/" >}}
+      link="docs/snapcast/snapcast-fork/" >}}
     {{< hextra/feature-card
       icon="play"
       title="Shairport-Sync Notes"
