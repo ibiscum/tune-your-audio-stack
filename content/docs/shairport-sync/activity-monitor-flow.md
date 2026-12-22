@@ -1,7 +1,7 @@
 ---
 type: docs
-prev: /
-next: docs/shairport-sync/alsa-audio-backend-flow
+prev: docs/shairport-sync/pipe-audio-backend-flow/
+next: docs/shairport-sync/d-bus-service-flow/
 ---
 
 {{% include "external/shairport-sync/Activity-Monitor-Flow" %}}

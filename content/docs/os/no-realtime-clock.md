@@ -2,8 +2,8 @@
 title: No Realtime Clock
 type: docs
 weight: 20
-prev: /
-next: docs/snapcast-fork
+prev: docs/os/raspberry-pi-boot-troubleshooting/
+next: docs/shairport-sync/
 ---
 
 In this setup, the Pis do not have a battery-backed RTC, so the time may be incorrect after a cold boot until network time sync completes. With running certain services, this can cause immediate shutdown after boot.

@@ -2,8 +2,10 @@
 title: Customized Snapcast
 type: docs
 weight: 25
-prev: /
-next: docs/folder/
+aliases:
+  - /docs/snapcast-fork/
+prev: /docs/os/no-realtime-clock/
+next: /docs/shairport-sync/
 ---
 
 You can find my fork here: [Snapcast fork](https://github.com/ibiscum/snapcast)
