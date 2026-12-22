@@ -3,6 +3,7 @@ title: Rust Applications
 type: docs
 prev: /docs/
 next: /docs/applications/rmpd/
+weight: 50
 sidebar:
   open: true
 ---

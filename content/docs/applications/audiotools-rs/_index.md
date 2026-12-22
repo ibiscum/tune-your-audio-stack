@@ -1,6 +1,8 @@
 ---
 title: Audiotools-Rs
 type: docs
+aliases:
+  - /docs/audiotools-rs/
 prev: /docs/applications/shairport-sync-rs/shairplay-rust/
 next: /docs/applications/audiotools-rs/maintain-album-art/
 sidebar:

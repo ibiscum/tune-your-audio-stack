@@ -1,7 +1,7 @@
 ---
 type: docs
 weight: 10
-prev: /
+prev: docs/shairport-sync/
 next: docs/shairport-sync/alsa-audio-backend-flow
 ---
 

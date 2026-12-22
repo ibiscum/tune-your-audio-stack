@@ -2,6 +2,8 @@
 title: Customized Snapcast
 type: docs
 weight: 25
+aliases:
+  - /docs/snapcast-fork/
 prev: /docs/os/no-realtime-clock/
 next: /docs/shairport-sync/
 ---
