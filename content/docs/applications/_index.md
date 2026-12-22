@@ -1,8 +1,8 @@
 ---
 title: Rust Applications
 type: docs
-prev: /
-next: docs/applications/rmpd
+prev: /docs/
+next: /docs/applications/rmpd/
 sidebar:
   open: true
 ---
