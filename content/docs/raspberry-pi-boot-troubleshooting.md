@@ -2,8 +2,8 @@
 title: Raspberry Pi boot troubleshooting
 type: docs
 weight: 15
-prev: /
-next: docs/no-realtime-clock
+prev: docs/introduction/
+next: docs/no-realtime-clock/
 ---
 
 This guide covers a Raspberry Pi 4 booting from a USB SSD with a HiFiBerry DAC.

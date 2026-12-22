@@ -3,7 +3,7 @@ title: Introduction
 type: docs
 weight: 10
 prev: /
-next: docs/raspberry-pi-boot-troubleshooting
+next: docs/raspberry-pi-boot-troubleshooting/
 ---
 
 This workspace contains practical runbooks for building and troubleshooting a Linux-based audio stack, with a focus on Raspberry Pi systems, timing reliability, and Snapcast-based multi-room playback.
