@@ -6,7 +6,7 @@ aliases:
 prev: /docs/applications/shairport-sync-rs/shairplay-rust/
 next: /docs/applications/audiotools-rs/maintain-album-art/
 sidebar:
-  open: true
+  open: false
 ---
 
 You can find my repository here: [Audiotools-Rs](https://github.com/ibiscum/audiotools-rs)

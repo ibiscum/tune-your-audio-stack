@@ -20,6 +20,11 @@ module:
       mounts:
         - source: docs
           target: content/external/audiotools-rs
+    - path: github.com/ibiscum/snapcast-rs
+      version: v0.19.1-0.20261224230507-453379e8f2e4
+      mounts:
+        - source: docs
+          target: content/external/snapcast-rs
 
 markup:
   # allow raw html

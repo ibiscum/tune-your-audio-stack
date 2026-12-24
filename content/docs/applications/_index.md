@@ -5,7 +5,7 @@ prev: /docs/
 next: /docs/applications/rmpd/
 weight: 50
 sidebar:
-  open: true
+  open: false
 ---
 
 Optimized Rust applications are a strong fit for embedded systems, especially for real-time audio synchronization.
