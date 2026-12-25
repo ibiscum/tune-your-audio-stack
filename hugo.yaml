@@ -31,7 +31,7 @@ module:
         - source: docs
           target: content/external/cyanrip-rs
     - path: github.com/ibiscum/snapcast-rs
-      version: v0.19.1-0.20261224230507-453379e8f2e4
+      version: v0.19.1-0.20261225004100-84ee0e52b2af
       mounts:
         - source: docs
           target: content/external/snapcast-rs
