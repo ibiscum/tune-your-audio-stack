@@ -62,3 +62,9 @@ HUGO_MODULE_REF=main ./regenerate-includes.sh
 ### Mermaid diagram expansion
 
 Mermaid diagrams include an expand button (`⤢`) in the top-right corner. Click it to open the diagram in a fullscreen modal, and click the expanded diagram (or anywhere in the overlay) to close it.
+
+### PRs
+
+```bash
+gh pr create --repo ibiscum/tune-your-audio-stack --base main --head develop
+```
