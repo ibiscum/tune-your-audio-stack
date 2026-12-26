@@ -21,7 +21,7 @@ module:
         - source: docs
           target: content/external/audiotools-rs
     - path: github.com/ibiscum/snapcast-rs
-      version: v0.19.1-0.20261224230507-453379e8f2e4
+      version: v0.19.1-0.20261225165144-c16fcbd6d8f3
       mounts:
         - source: docs
           target: content/external/snapcast-rs

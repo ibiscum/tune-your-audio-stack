@@ -49,14 +49,22 @@ See [Update modules](https://gohugo.io/hugo-modules/use-modules/#update-modules)
 Use the root script to update pinned include modules and rebuild the site:
 
 ```shell
-./regenerate-includes.sh
+./scripts/regenerate-includes.pl
 ```
 
-By default it resolves include modules from the `develop` branch. You can override that via argument or environment variable:
+By default it resolves include modules from prefix `github.com/ibiscum`, detects matching module paths from `go.mod` and `hugo.yaml`, updates each module from branch `develop`, and then pins the resolved commit version so `go.mod` and `hugo.yaml` stay in sync.
+You can override prefix/repository/branch/tag via flags:
 
 ```shell
-./regenerate-includes.sh main
-HUGO_MODULE_REF=main ./regenerate-includes.sh
+./scripts/regenerate-includes.pl --prefix github.com/ibiscum --branch main
+./scripts/regenerate-includes.pl --prefix ibiscum --tag v1.2.3
+./scripts/regenerate-includes.pl --prefix github.com/ibiscum --repo snapcast --tag v0.35.1
+```
+
+You can also set defaults via environment variables:
+
+```shell
+HUGO_MODULE_PREFIX=github.com/ibiscum HUGO_MODULE_REF=main ./scripts/regenerate-includes.pl
 ```
 
 ### Mermaid diagram expansion

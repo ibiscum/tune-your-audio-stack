@@ -1,8 +1,8 @@
 ---
-title: Snapcast-Client Profiling
 type: docs
 prev: docs/applications/snapcast-rs/
-next: /docs/
+next: docs/applications/snapcast-rs/snapcast-systemd-user-service/
+weight: 10
 ---
 
 {{% include "external/snapcast-rs/snapclient-profiling" %}}

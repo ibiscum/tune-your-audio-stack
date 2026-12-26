@@ -11,3 +11,6 @@
 - Normalize homepage feature-card doc links to project-site-safe relative paths with trailing slashes.
 - Fix homepage feature-card links when the site is deployed under a subdirectory.
 - Install ripgrep for manual GitHub Pages builds so include regeneration can run.
+- Replace `regenerate-includes.sh` with `scripts/regenerate-includes.pl` and update docs/workflow references.
+- Add `--prefix`, `--branch`, and `--tag` options to include regeneration for prefix/ref selection.
+- Add `--repository/--repo` filtering and auto-detect modules from `go.mod` and `hugo.yaml`, with auto mode updating from branch `develop` and then pinning resolved versions.

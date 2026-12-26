@@ -1,9 +1,9 @@
 ---
 title: Snapcast-Rs
 type: docs
+prev: docs/applications/audiotools-rs/scrobbler/
+next: docs/applications/snapcast-rs/snapclient-profiling/
 weight: 40
-prev: /docs/applications/audiotools-rs/scrobbler/
-next: /docs/
 ---
 
 For the current setup, the focus is on optimizing routing and processing of FLAC files streamed directly to ALSA-driven DACs.

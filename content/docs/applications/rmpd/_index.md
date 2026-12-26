@@ -1,9 +1,9 @@
 ---
 title: Rmpd
 type: docs
-prev: /docs/applications/
+prev: docs/applications/
+next: docs/applications/rmpc/
 weight: 10
-next: /docs/applications/rmpc/
 ---
 
 TBD
